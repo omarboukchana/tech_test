@@ -1,0 +1,9 @@
+data/
+analysis_outputs/
+logs/
+*.pt
+*.joblib
+*.wav
+__pycache__/
+.vscode/
+.venv/

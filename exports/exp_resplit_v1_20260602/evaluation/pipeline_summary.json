@@ -1,0 +1,25 @@
+{
+  "segmentation": {
+    "iou_threshold": 0.5,
+    "TP": 42,
+    "FP": 36,
+    "FN": 116,
+    "precision": 0.5384615384615384,
+    "recall": 0.26582278481012656,
+    "f1": 0.35593220338983045,
+    "total_predictions": 78,
+    "total_ground_truths": 158
+  },
+  "classification": {
+    "labels": [
+      "h",
+      "mb",
+      "n",
+      "sb",
+      "v"
+    ],
+    "accuracy": 0.8095238095238095,
+    "macro_f1": 0.5706155632984901,
+    "micro_f1": 0.8095238095238095
+  }
+}

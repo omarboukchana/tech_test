@@ -1,0 +1,11 @@
+{
+  "exp_dir": "analysis_outputs/experiments/exp_resplit_v1_20260602",
+  "classifier": "analysis_outputs/experiments/exp_resplit_v1_20260602/classification/best_model.joblib",
+  "crnn_ckpt": "analysis_outputs/experiments/exp_resplit_v1_20260602/segmentation/crnn_segmenter.pt",
+  "pipeline_results": "analysis_outputs/experiments/exp_resplit_v1_20260602/pipeline_results.csv",
+  "counts": {
+    "train": 1947,
+    "val": 344,
+    "test": 158
+  }
+}

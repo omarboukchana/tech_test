@@ -1,0 +1,8 @@
+model,macro_f1,accuracy
+borderline_smote_gradient_boosting,0.7178934044053363,0.9215116279069767
+borderline_smote_logistic_regression_one_vs_rest,0.7019172353326363,0.8924418604651163
+borderline_smote_logistic_regression_multiclass,0.6970848179862598,0.8924418604651163
+borderline_smote_random_forest,0.6818616202518156,0.9069767441860465
+borderline_smote_linear_svm_one_vs_rest,0.6736727245896624,0.8866279069767442
+borderline_smote_knn_scaled,0.5883282674203458,0.7732558139534884
+borderline_smote_gaussian_nb,0.5822925418160884,0.7616279069767442

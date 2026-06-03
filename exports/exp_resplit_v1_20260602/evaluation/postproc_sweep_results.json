@@ -1,0 +1,99 @@
+{
+  "baseline": {
+    "TP": 30,
+    "FP": 132,
+    "FN": 128,
+    "precision": 0.18518518518518517,
+    "recall": 0.189873417721519,
+    "f1": 0.1875,
+    "total_preds": 162,
+    "total_gts": 158
+  },
+  "fix_a_best": {
+    "TP": 33,
+    "FP": 39,
+    "FN": 125,
+    "precision": 0.4583333333333333,
+    "recall": 0.2088607594936709,
+    "f1": 0.28695652173913044,
+    "total_preds": 72,
+    "total_gts": 158,
+    "params": {
+      "start_th": 0.55,
+      "end_th": 0.35,
+      "smooth_window": 1,
+      "min_dur": 0.0,
+      "merge_gap": 0.0
+    }
+  },
+  "fix_b_best": {
+    "TP": 30,
+    "FP": 113,
+    "FN": 128,
+    "precision": 0.2097902097902098,
+    "recall": 0.189873417721519,
+    "f1": 0.1993355481727575,
+    "total_preds": 143,
+    "total_gts": 158,
+    "params": {
+      "start_th": 0.5,
+      "end_th": 0.5,
+      "smooth_window": 1,
+      "min_dur": 0.03,
+      "merge_gap": 0.0
+    }
+  },
+  "fix_c_best": {
+    "TP": 30,
+    "FP": 96,
+    "FN": 128,
+    "precision": 0.23809523809523808,
+    "recall": 0.189873417721519,
+    "f1": 0.2112676056338028,
+    "total_preds": 126,
+    "total_gts": 158,
+    "params": {
+      "start_th": 0.5,
+      "end_th": 0.5,
+      "smooth_window": 7,
+      "smooth_type": "median",
+      "min_dur": 0.0,
+      "merge_gap": 0.0
+    }
+  },
+  "fix_d_best": {
+    "TP": 31,
+    "FP": 80,
+    "FN": 127,
+    "precision": 0.27927927927927926,
+    "recall": 0.1962025316455696,
+    "f1": 0.23048327137546468,
+    "total_preds": 111,
+    "total_gts": 158,
+    "params": {
+      "start_th": 0.5,
+      "end_th": 0.5,
+      "smooth_window": 1,
+      "min_dur": 0.0,
+      "merge_gap": 0.08
+    }
+  },
+  "combined_best": {
+    "TP": 36,
+    "FP": 48,
+    "FN": 122,
+    "precision": 0.42857142857142855,
+    "recall": 0.22784810126582278,
+    "f1": 0.2975206611570248,
+    "total_preds": 84,
+    "total_gts": 158,
+    "params": {
+      "start_th": 0.5,
+      "end_th": 0.4,
+      "smooth_window": 1,
+      "smooth_type": "ma",
+      "min_dur": 0.0,
+      "merge_gap": 0.05
+    }
+  }
+}
