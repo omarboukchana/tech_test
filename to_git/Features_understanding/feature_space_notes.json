@@ -1,0 +1,32 @@
+{
+  "CNN Features": {
+    "plot": "feature_space_cnn_features.png",
+    "reducer": "UMAP",
+    "note": "3-layer CNN trained on target segments; penultimate activations",
+    "silhouette_2d": 0.3019965887069702
+  },
+  "PANNs Features": {
+    "plot": "feature_space_panns_features.png",
+    "reducer": "UMAP",
+    "note": "PANNs fallback acoustic features (FileNotFoundError: PANNs CNN14 checkpoint not available locally at /home/omar/panns_data/Cnn14_mAP=0.431.pth; automatic Zenodo download was skipped because it was too slow for this run)",
+    "silhouette_2d": 0.08352773636579514
+  },
+  "CRNN Features": {
+    "plot": "feature_space_crnn_features.png",
+    "reducer": "UMAP",
+    "note": "small CNN-GRU trained on target segments; mean-pooled GRU embeddings",
+    "silhouette_2d": 0.16770713031291962
+  },
+  "Wav2Vec2 Features": {
+    "plot": "feature_space_wav2vec2_features.png",
+    "reducer": "UMAP",
+    "note": "facebook/wav2vec2-base mean-pooled last hidden state",
+    "silhouette_2d": -0.02248895727097988
+  },
+  "YAMNet Features": {
+    "plot": "feature_space_yamnet_features.png",
+    "reducer": "UMAP",
+    "note": "YAMNet TF-Hub frame embeddings mean-pooled over time",
+    "silhouette_2d": 0.08641954511404037
+  }
+}
